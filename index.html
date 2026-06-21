@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gear 5 Luffy Surprise</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+font-family:Arial,sans-serif;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+}
+
+.box{
+width:180px;
+height:180px;
+background:#ffcc00;
+border-radius:20px;
+font-size:90px;
+display:flex;
+justify-content:center;
+align-items:center;
+cursor:pointer;
+margin:auto;
+box-shadow:0 0 30px gold;
+transition:.4s;
+animation:float 2s infinite ease-in-out;
+}
+
+.box:hover{
+transform:scale(1.08);
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+.hidden{
+display:none;
+}
+
+#surprise{
+margin-top:20px;
+animation:pop 1s forwards;
+}
+
+#surprise img{
+width:300px;
+max-width:90%;
+filter:drop-shadow(0 0 25px white);
+}
+
+#text{
+font-size:35px;
+font-weight:bold;
+color:white;
+margin-top:10px;
+}
+
+@keyframes pop{
+from{
+opacity:0;
+transform:scale(0);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.sparkle{
+position:absolute;
+font-size:30px;
+animation:spark 3s infinite linear;
+}
+
+@keyframes spark{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="sparkle" style="left:15%;">⭐</div>
+<div class="sparkle" style="left:35%;animation-delay:1s;">✨</div>
+<div class="sparkle" style="left:60%;animation-delay:2s;">☁️</div>
+<div class="sparkle" style="left:80%;animation-delay:1.5s;">⭐</div>
+
+<div class="container">
+
+<div class="box" onclick="openBox()">
+🎁
+</div>
+
+<div id="surprise" class="hidden">
+
+<img src="luffy-gear5.png">
+
+<div id="text">
+🎉 Surprise! Gear 5 Luffy Appears! 🎉
+<br><br>
+☁️ The Warrior of Liberation ☁️
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openBox(){
+
+document.querySelector('.box').style.display="none";
+
+document.getElementById('surprise').classList.remove('hidden');
+
+}
+
+</script>
+
+</body>
+</html>
